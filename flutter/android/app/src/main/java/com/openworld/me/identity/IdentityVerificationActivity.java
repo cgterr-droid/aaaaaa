@@ -130,7 +130,7 @@ public final class IdentityVerificationActivity extends Activity {
                             digits.append(key);
                         }
                         for (int i = 0; i < cells.length; i++) cells[i].setText(i < digits.length() ? "●" : "");
-                        boxes.setContentDescription("验证码，已输入" + digits.length() + "位，共6位");
+                        boxes.setContentDescription("支付密码，已输入" + digits.length() + "位，共6位");
                         if (digits.length() == 6) manager.submit(this, digits.toString());
                     });
                 }
