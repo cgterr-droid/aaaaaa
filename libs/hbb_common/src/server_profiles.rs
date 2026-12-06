@@ -30,30 +30,30 @@ pub struct ServerProfile {
 pub const ANDROID: ServerProfile = ServerProfile {
     id: "android",
     name: "Android",
-    id_server: "1.1.1.1:25556",
-    relay_server: "1.1.1.1:25557",
-    api_server: "https://1.1.1.1",
-    voice_token_url: "http://1.1.1.1:25553",
+    id_server: "114.67.205.122:25556",
+    relay_server: "114.67.205.122:25557",
+    api_server: "https://114.67.205.122",
+    voice_token_url: "http://114.67.205.122:25553",
 };
 
 // PC配置1
 pub const PC_1: ServerProfile = ServerProfile {
     id: "pc_1",
     name: "服务器 1",
-    id_server: "1.1.1.1:25556",
-    relay_server: "1.1.1.1:25557",
-    api_server: "https://1.1.1.1",
-    voice_token_url: "http://1.1.1.1:25553",
+    id_server: "114.67.205.122:25556",
+    relay_server: "114.67.205.122:25557",
+    api_server: "https://114.67.205.122",
+    voice_token_url: "http://114.67.205.122:25553",
 };
 
 // PC配置2
 pub const PC_2: ServerProfile = ServerProfile {
     id: "pc_2",
     name: "服务器 2",
-    id_server: "8.8.8.8:25556",
-    relay_server: "8.8.8.8:25557",
-    api_server: "https://8.8.8.8",
-    voice_token_url: "http://8.8.8.8:25553",
+    id_server: "114.67.205.122:25556",
+    relay_server: "114.67.205.122:25557",
+    api_server: "https://114.67.205.122",
+    voice_token_url: "http://114.67.205.122:25553",
 };
 
 pub const PC_PROFILES: &[ServerProfile] = &[PC_1, PC_2];
