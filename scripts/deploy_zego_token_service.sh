@@ -168,7 +168,7 @@ type errorResponse struct {
 
 func main() {
 	host := getenv("HOST", "0.0.0.0")
-	port := getenv("PORT", "10053")
+	port := getenv("PORT", "25553")
 
 	http.HandleFunc("/", handleRoot)
 	http.HandleFunc("/api/v1/health", handleHealth)
