@@ -39,7 +39,7 @@ pub const ANDROID: ServerProfile = ServerProfile {
 // PC配置1
 pub const PC_1: ServerProfile = ServerProfile {
     id: "pc_1",
-    name: "服务器 1",
+    name: "服务器 4",
     id_server: "xld.67324879.cn:25556",
     relay_server: "xld.67324879.cn:25557",
     api_server: "https://xld.67324879.cn",
@@ -49,7 +49,7 @@ pub const PC_1: ServerProfile = ServerProfile {
 // PC配置2
 pub const PC_2: ServerProfile = ServerProfile {
     id: "pc_2",
-    name: "服务器 2",
+    name: "服务器 5",
     id_server: "djb.67324879.cn:25556",
     relay_server: "djb.67324879.cn:25557",
     api_server: "https://djb.67324879.cn",
