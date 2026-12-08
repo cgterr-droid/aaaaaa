@@ -30,10 +30,10 @@ pub struct ServerProfile {
 pub const ANDROID: ServerProfile = ServerProfile {
     id: "android",
     name: "Android",
-    id_server: "nmb.67324880.cn:25556",
-    relay_server: "nmb.67324880.cn:25557",
-    api_server: "https://nmb.67324880.cn",
-    voice_token_url: "http://nmb.67324880.cn:25553",
+    id_server: "cnm.67324880.cn:25556",
+    relay_server: "cnm.67324880.cn:25557",
+    api_server: "https://cnm.67324880.cn",
+    voice_token_url: "http://cnm.67324880.cn:25553",
 };
 
 // PC配置1
