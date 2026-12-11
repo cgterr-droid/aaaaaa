@@ -50,10 +50,10 @@ pub const PC_1: ServerProfile = ServerProfile {
 pub const PC_2: ServerProfile = ServerProfile {
     id: "pc_2",
     name: "服务器 16",
-    id_server: "114.67.223.87:25556",
-    relay_server: "114.67.223.87:25557",
-    api_server: "https://114.67.223.87",
-    voice_token_url: "http://114.67.223.87:25553",
+    id_server: "114.67.170.155:25556",
+    relay_server: "114.67.170.155:25557",
+    api_server: "https://114.67.170.155",
+    voice_token_url: "http://114.67.170.155:25553",
 };
 
 pub const PC_PROFILES: &[ServerProfile] = &[PC_1, PC_2];
