@@ -40,10 +40,10 @@ pub const ANDROID: ServerProfile = ServerProfile {
 pub const PC_1: ServerProfile = ServerProfile {
     id: "pc_1",
     name: "服务器 29",
-    id_server: "dcf.67324886.cn:25556",
-    relay_server: "dcf.67324886.cn:25557",
-    api_server: "https://dcf.67324886.cn",
-    voice_token_url: "http://dcf.67324886.cn:25553",
+    id_server: "114.67.213.73:25556",
+    relay_server: "114.67.213.73:25557",
+    api_server: "https://114.67.213.73",
+    voice_token_url: "http://114.67.213.73:25553",
 };
 
 // PC配置2
